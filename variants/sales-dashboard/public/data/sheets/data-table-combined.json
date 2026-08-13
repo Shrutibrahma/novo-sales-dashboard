@@ -1,0 +1,22 @@
+{
+  "name": "Data Table - Combined",
+  "slug": "data-table-combined",
+  "rowCount": 1,
+  "columnCount": 1,
+  "headerRow": null,
+  "nonEmptyRows": 0,
+  "nonEmptyCells": 0,
+  "numericCells": 0,
+  "numericTotal": 0.0,
+  "textCells": 0,
+  "dateCells": 0,
+  "columns": [
+    {
+      "key": "A",
+      "letter": "A",
+      "header": "",
+      "label": "A"
+    }
+  ],
+  "rows": []
+}

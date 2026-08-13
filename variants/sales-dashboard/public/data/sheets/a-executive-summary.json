@@ -1,0 +1,118 @@
+{
+  "name": "A.  Executive Summary",
+  "slug": "a-executive-summary",
+  "rowCount": 7,
+  "columnCount": 17,
+  "headerRow": null,
+  "nonEmptyRows": 0,
+  "nonEmptyCells": 0,
+  "numericCells": 0,
+  "numericTotal": 0.0,
+  "textCells": 0,
+  "dateCells": 0,
+  "columns": [
+    {
+      "key": "A",
+      "letter": "A",
+      "header": "",
+      "label": "A"
+    },
+    {
+      "key": "B",
+      "letter": "B",
+      "header": "",
+      "label": "B"
+    },
+    {
+      "key": "C",
+      "letter": "C",
+      "header": "",
+      "label": "C"
+    },
+    {
+      "key": "D",
+      "letter": "D",
+      "header": "",
+      "label": "D"
+    },
+    {
+      "key": "E",
+      "letter": "E",
+      "header": "",
+      "label": "E"
+    },
+    {
+      "key": "F",
+      "letter": "F",
+      "header": "",
+      "label": "F"
+    },
+    {
+      "key": "G",
+      "letter": "G",
+      "header": "",
+      "label": "G"
+    },
+    {
+      "key": "H",
+      "letter": "H",
+      "header": "",
+      "label": "H"
+    },
+    {
+      "key": "I",
+      "letter": "I",
+      "header": "",
+      "label": "I"
+    },
+    {
+      "key": "J",
+      "letter": "J",
+      "header": "",
+      "label": "J"
+    },
+    {
+      "key": "K",
+      "letter": "K",
+      "header": "",
+      "label": "K"
+    },
+    {
+      "key": "L",
+      "letter": "L",
+      "header": "",
+      "label": "L"
+    },
+    {
+      "key": "M",
+      "letter": "M",
+      "header": "",
+      "label": "M"
+    },
+    {
+      "key": "N",
+      "letter": "N",
+      "header": "",
+      "label": "N"
+    },
+    {
+      "key": "O",
+      "letter": "O",
+      "header": "",
+      "label": "O"
+    },
+    {
+      "key": "P",
+      "letter": "P",
+      "header": "",
+      "label": "P"
+    },
+    {
+      "key": "Q",
+      "letter": "Q",
+      "header": "",
+      "label": "Q"
+    }
+  ],
+  "rows": []
+}

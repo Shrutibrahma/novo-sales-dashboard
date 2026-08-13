@@ -1,0 +1,226 @@
+{
+  "name": "Drop Downs ",
+  "slug": "drop-downs",
+  "rowCount": 34,
+  "columnCount": 1,
+  "headerRow": null,
+  "nonEmptyRows": 29,
+  "nonEmptyCells": 29,
+  "numericCells": 0,
+  "numericTotal": 0.0,
+  "textCells": 29,
+  "dateCells": 0,
+  "columns": [
+    {
+      "key": "A",
+      "letter": "A",
+      "header": "",
+      "label": "A"
+    }
+  ],
+  "rows": [
+    {
+      "rowNumber": 1,
+      "values": [
+        "Source Drop Down List"
+      ],
+      "nonEmptyCount": 1
+    },
+    {
+      "rowNumber": 2,
+      "values": [
+        "New Web"
+      ],
+      "nonEmptyCount": 1
+    },
+    {
+      "rowNumber": 3,
+      "values": [
+        "Existing"
+      ],
+      "nonEmptyCount": 1
+    },
+    {
+      "rowNumber": 4,
+      "values": [
+        "Referral"
+      ],
+      "nonEmptyCount": 1
+    },
+    {
+      "rowNumber": 5,
+      "values": [
+        "Other"
+      ],
+      "nonEmptyCount": 1
+    },
+    {
+      "rowNumber": 7,
+      "values": [
+        "Profit Center Drop Down List"
+      ],
+      "nonEmptyCount": 1
+    },
+    {
+      "rowNumber": 8,
+      "values": [
+        "Machine Build"
+      ],
+      "nonEmptyCount": 1
+    },
+    {
+      "rowNumber": 9,
+      "values": [
+        "Cut to Length"
+      ],
+      "nonEmptyCount": 1
+    },
+    {
+      "rowNumber": 10,
+      "values": [
+        "Wire Form"
+      ],
+      "nonEmptyCount": 1
+    },
+    {
+      "rowNumber": 11,
+      "values": [
+        "Machining"
+      ],
+      "nonEmptyCount": 1
+    },
+    {
+      "rowNumber": 12,
+      "values": [
+        "resale"
+      ],
+      "nonEmptyCount": 1
+    },
+    {
+      "rowNumber": 14,
+      "values": [
+        "Project Type"
+      ],
+      "nonEmptyCount": 1
+    },
+    {
+      "rowNumber": 15,
+      "values": [
+        "1-Shot"
+      ],
+      "nonEmptyCount": 1
+    },
+    {
+      "rowNumber": 16,
+      "values": [
+        "Annual Monthly"
+      ],
+      "nonEmptyCount": 1
+    },
+    {
+      "rowNumber": 17,
+      "values": [
+        "Annual Quarterly"
+      ],
+      "nonEmptyCount": 1
+    },
+    {
+      "rowNumber": 19,
+      "values": [
+        "Potential"
+      ],
+      "nonEmptyCount": 1
+    },
+    {
+      "rowNumber": 20,
+      "values": [
+        "Low"
+      ],
+      "nonEmptyCount": 1
+    },
+    {
+      "rowNumber": 21,
+      "values": [
+        "Medium"
+      ],
+      "nonEmptyCount": 1
+    },
+    {
+      "rowNumber": 22,
+      "values": [
+        "High"
+      ],
+      "nonEmptyCount": 1
+    },
+    {
+      "rowNumber": 24,
+      "values": [
+        "Win/Loss"
+      ],
+      "nonEmptyCount": 1
+    },
+    {
+      "rowNumber": 25,
+      "values": [
+        "Win"
+      ],
+      "nonEmptyCount": 1
+    },
+    {
+      "rowNumber": 26,
+      "values": [
+        "Loss"
+      ],
+      "nonEmptyCount": 1
+    },
+    {
+      "rowNumber": 28,
+      "values": [
+        "Lost Reason"
+      ],
+      "nonEmptyCount": 1
+    },
+    {
+      "rowNumber": 29,
+      "values": [
+        "Quote Expired"
+      ],
+      "nonEmptyCount": 1
+    },
+    {
+      "rowNumber": 30,
+      "values": [
+        "Project Suspended"
+      ],
+      "nonEmptyCount": 1
+    },
+    {
+      "rowNumber": 31,
+      "values": [
+        "Price"
+      ],
+      "nonEmptyCount": 1
+    },
+    {
+      "rowNumber": 32,
+      "values": [
+        "Lead Time"
+      ],
+      "nonEmptyCount": 1
+    },
+    {
+      "rowNumber": 33,
+      "values": [
+        "Quality"
+      ],
+      "nonEmptyCount": 1
+    },
+    {
+      "rowNumber": 34,
+      "values": [
+        "Other"
+      ],
+      "nonEmptyCount": 1
+    }
+  ]
+}

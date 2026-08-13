@@ -1,0 +1,737 @@
+{
+  "name": "CTL competition",
+  "slug": "ctl-competition",
+  "rowCount": 50,
+  "columnCount": 8,
+  "headerRow": 10,
+  "nonEmptyRows": 48,
+  "nonEmptyCells": 143,
+  "numericCells": 11,
+  "numericTotal": 231.0,
+  "textCells": 132,
+  "dateCells": 0,
+  "columns": [
+    {
+      "key": "A",
+      "letter": "A",
+      "header": "Apex Wire Products",
+      "label": "A Apex Wire Products"
+    },
+    {
+      "key": "B",
+      "letter": "B",
+      "header": "http://www.apexwireproducts.com/wire-straightening-cutting-services.html",
+      "label": "B http://www.apexwireproducts.com/wire-straightening-cutting-services.html"
+    },
+    {
+      "key": "C",
+      "letter": "C",
+      "header": "14",
+      "label": "C 14"
+    },
+    {
+      "key": "D",
+      "letter": "D",
+      "header": "no",
+      "label": "D no"
+    },
+    {
+      "key": "E",
+      "letter": "E",
+      "header": "",
+      "label": "E"
+    },
+    {
+      "key": "F",
+      "letter": "F",
+      "header": "Stamar Packaging",
+      "label": "F Stamar Packaging"
+    },
+    {
+      "key": "G",
+      "letter": "G",
+      "header": "",
+      "label": "G"
+    },
+    {
+      "key": "H",
+      "letter": "H",
+      "header": "Glue Dots",
+      "label": "H Glue Dots"
+    }
+  ],
+  "rows": [
+    {
+      "rowNumber": 1,
+      "values": [
+        "Competitor",
+        "website",
+        "Domain Authority",
+        "Adwords?",
+        null,
+        "Who are competitors",
+        null,
+        null
+      ],
+      "nonEmptyCount": 5
+    },
+    {
+      "rowNumber": 2,
+      "values": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "distributors",
+        null,
+        "brands"
+      ],
+      "nonEmptyCount": 2
+    },
+    {
+      "rowNumber": 3,
+      "values": [
+        "Laurel Wire",
+        "http://www.laurelwire.com/",
+        24,
+        "yes",
+        null,
+        "Sealed Air",
+        "heating element",
+        null
+      ],
+      "nonEmptyCount": 6
+    },
+    {
+      "rowNumber": 4,
+      "values": [
+        "ERA Wire",
+        "https://www.erawire.com/",
+        18,
+        "no",
+        null,
+        "Storopack Inc",
+        null,
+        "ADM"
+      ],
+      "nonEmptyCount": 6
+    },
+    {
+      "rowNumber": 5,
+      "values": [
+        "Fort Wayne Metals",
+        "https://www.fwmetals.com/",
+        31,
+        "yes",
+        null,
+        "Classic Packaging Corp",
+        null,
+        "Shurtape"
+      ],
+      "nonEmptyCount": 6
+    },
+    {
+      "rowNumber": 6,
+      "values": [
+        "California Fine Wire",
+        "http://www.calfinewire.com/cutting-straightening.html",
+        28,
+        "no",
+        null,
+        "Associated Bag",
+        null,
+        "Cushionshield"
+      ],
+      "nonEmptyCount": 6
+    },
+    {
+      "rowNumber": 7,
+      "values": [
+        "Jersey Strand and Cable",
+        "https://jerseystrandandcable.com/",
+        18,
+        "no",
+        null,
+        "Alta Packaging",
+        null,
+        "Wulftec"
+      ],
+      "nonEmptyCount": 6
+    },
+    {
+      "rowNumber": 8,
+      "values": [
+        "Cole Wire",
+        "https://www.colewire.com/",
+        26,
+        "no",
+        null,
+        "Kyana Packaging Industrial Supply",
+        null,
+        "Polychem"
+      ],
+      "nonEmptyCount": 6
+    },
+    {
+      "rowNumber": 9,
+      "values": [
+        "Scott Electronics",
+        "http://www.scottelec.com/wire-cutting-stripping-labeling.html",
+        14,
+        "no",
+        null,
+        "Soft Packaging",
+        null,
+        "3M"
+      ],
+      "nonEmptyCount": 6
+    },
+    {
+      "rowNumber": 10,
+      "values": [
+        "Apex Wire Products",
+        "http://www.apexwireproducts.com/wire-straightening-cutting-services.html",
+        14,
+        "no",
+        null,
+        "Stamar Packaging",
+        null,
+        "Glue Dots"
+      ],
+      "nonEmptyCount": 6
+    },
+    {
+      "rowNumber": 11,
+      "values": [
+        "Knight Precision Wire",
+        "http://www.knight-precision-wire.co.uk/services/cut-to-length-wire/",
+        16,
+        "no",
+        null,
+        null,
+        null,
+        "Polyair"
+      ],
+      "nonEmptyCount": 5
+    },
+    {
+      "rowNumber": 12,
+      "values": [
+        "Omega Leads",
+        "https://www.omegaleads.com/wire-processing",
+        25,
+        "no",
+        null,
+        null,
+        null,
+        null
+      ],
+      "nonEmptyCount": 4
+    },
+    {
+      "rowNumber": 13,
+      "values": [
+        "Wire Cut Company",
+        "http://www.wirecutcompany.com/",
+        17,
+        "no",
+        null,
+        "hanging calendar wire",
+        null,
+        null
+      ],
+      "nonEmptyCount": 5
+    },
+    {
+      "rowNumber": 14,
+      "values": [
+        "Wytech",
+        null,
+        null,
+        null,
+        null,
+        "Acco",
+        null,
+        null
+      ],
+      "nonEmptyCount": 2
+    },
+    {
+      "rowNumber": 16,
+      "values": [
+        "Tantalum Marker Campaign",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "nonEmptyCount": 1
+    },
+    {
+      "rowNumber": 18,
+      "values": [
+        "Spine Wave",
+        "https://www.spinewave.com/",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "nonEmptyCount": 2
+    },
+    {
+      "rowNumber": 19,
+      "values": [
+        "X-medics",
+        "https://x-medics.com/",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "nonEmptyCount": 2
+    },
+    {
+      "rowNumber": 20,
+      "values": [
+        "Nvision Biomedical Technologies",
+        "http://www.nvisionbiomed.com/",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "nonEmptyCount": 2
+    },
+    {
+      "rowNumber": 21,
+      "values": [
+        "Bentec Medical",
+        "http://bentecmed.com/",
+        null,
+        null,
+        null,
+        "eyewear",
+        null,
+        null
+      ],
+      "nonEmptyCount": 3
+    },
+    {
+      "rowNumber": 22,
+      "values": [
+        "Ackerman USA",
+        "http://www.ackermannusa.com/",
+        null,
+        null,
+        null,
+        "Shuron LTD",
+        null,
+        null
+      ],
+      "nonEmptyCount": 3
+    },
+    {
+      "rowNumber": 23,
+      "values": [
+        "Halifax Biomedical",
+        "http://halifaxbiomedical.com/products/halifax-bead-inserter/",
+        null,
+        null,
+        null,
+        "Charmant",
+        null,
+        null
+      ],
+      "nonEmptyCount": 3
+    },
+    {
+      "rowNumber": 24,
+      "values": [
+        "Innovate Surgical Designs",
+        "http://www.innovativesurgicaldesigns.com/",
+        null,
+        null,
+        null,
+        "Kenmark Group",
+        null,
+        null
+      ],
+      "nonEmptyCount": 3
+    },
+    {
+      "rowNumber": 25,
+      "values": [
+        "Panther Orthopedics Inc",
+        null,
+        null,
+        null,
+        null,
+        "Luxottica Group",
+        null,
+        null
+      ],
+      "nonEmptyCount": 2
+    },
+    {
+      "rowNumber": 26,
+      "values": [
+        "Nano Therapeutics PVT",
+        null,
+        null,
+        null,
+        null,
+        "Marchon Eyewear",
+        null,
+        null
+      ],
+      "nonEmptyCount": 2
+    },
+    {
+      "rowNumber": 27,
+      "values": [
+        "Precision Spine Inc",
+        "http://www.precisionspineinc.com/",
+        null,
+        null,
+        null,
+        "Marcolin USA",
+        null,
+        null
+      ],
+      "nonEmptyCount": 3
+    },
+    {
+      "rowNumber": 28,
+      "values": [
+        "Laserage Technology Corp",
+        null,
+        null,
+        null,
+        null,
+        "Safilo Group",
+        null,
+        null
+      ],
+      "nonEmptyCount": 2
+    },
+    {
+      "rowNumber": 29,
+      "values": [
+        "Tegra Medical",
+        null,
+        null,
+        null,
+        null,
+        "Silhouette Optical",
+        null,
+        null
+      ],
+      "nonEmptyCount": 2
+    },
+    {
+      "rowNumber": 30,
+      "values": [
+        "Mikron Mikina",
+        null,
+        null,
+        null,
+        null,
+        "Tura",
+        null,
+        null
+      ],
+      "nonEmptyCount": 2
+    },
+    {
+      "rowNumber": 31,
+      "values": [
+        "Moorfields Eye Hospital",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "nonEmptyCount": 1
+    },
+    {
+      "rowNumber": 32,
+      "values": [
+        "Elite Medical",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "nonEmptyCount": 1
+    },
+    {
+      "rowNumber": 33,
+      "values": [
+        "Vertera Spine",
+        null,
+        null,
+        null,
+        null,
+        "fishing lures",
+        null,
+        null
+      ],
+      "nonEmptyCount": 2
+    },
+    {
+      "rowNumber": 34,
+      "values": [
+        "Jade Precision Medical Components",
+        "https://www.jademed.com/",
+        null,
+        null,
+        null,
+        "Thomas Spinning Lures",
+        null,
+        null
+      ],
+      "nonEmptyCount": 3
+    },
+    {
+      "rowNumber": 35,
+      "values": [
+        "Eptam Plastics",
+        "http://www.eptam.com/",
+        null,
+        null,
+        null,
+        "AFTCO American Fishing Tackle",
+        null,
+        null
+      ],
+      "nonEmptyCount": 3
+    },
+    {
+      "rowNumber": 36,
+      "values": [
+        "Ametek",
+        null,
+        null,
+        null,
+        null,
+        "HighRoller Fishing Lure",
+        null,
+        null
+      ],
+      "nonEmptyCount": 2
+    },
+    {
+      "rowNumber": 37,
+      "values": [
+        "Accumax",
+        "https://www.stemcell.com/accumax.html",
+        null,
+        null,
+        null,
+        "Dardevle by Eppinger",
+        null,
+        null
+      ],
+      "nonEmptyCount": 3
+    },
+    {
+      "rowNumber": 38,
+      "values": [
+        "LNS Turbo",
+        "https://www.lns-america.com/",
+        null,
+        null,
+        null,
+        "Penn Fishing Manufacturing Co",
+        null,
+        null
+      ],
+      "nonEmptyCount": 3
+    },
+    {
+      "rowNumber": 39,
+      "values": [
+        "LLNL",
+        "https://www.llnl.gov/",
+        null,
+        null,
+        null,
+        "Maynards Tackle",
+        null,
+        null
+      ],
+      "nonEmptyCount": 3
+    },
+    {
+      "rowNumber": 40,
+      "values": [
+        "Tecomet",
+        "https://www.tecomet.com/index.html",
+        null,
+        null,
+        null,
+        "Gibbs Lure",
+        null,
+        null
+      ],
+      "nonEmptyCount": 3
+    },
+    {
+      "rowNumber": 41,
+      "values": [
+        "Curiveta LLC",
+        null,
+        null,
+        null,
+        null,
+        "Venom Manufacturing",
+        null,
+        null
+      ],
+      "nonEmptyCount": 2
+    },
+    {
+      "rowNumber": 42,
+      "values": [
+        "HD Surgical",
+        "http://www.hdsurgical.com/",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "nonEmptyCount": 2
+    },
+    {
+      "rowNumber": 43,
+      "values": [
+        "Abbott Laboratories",
+        "http://www.abbott.com/",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "nonEmptyCount": 2
+    },
+    {
+      "rowNumber": 44,
+      "values": [
+        "Duke Manufacturing",
+        "https://dukemfg.com/",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "nonEmptyCount": 2
+    },
+    {
+      "rowNumber": 45,
+      "values": [
+        "PPD Meditech",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "nonEmptyCount": 1
+    },
+    {
+      "rowNumber": 46,
+      "values": [
+        "Miami Medspa",
+        "http://coolmedspamiami.com/en/",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "nonEmptyCount": 2
+    },
+    {
+      "rowNumber": 47,
+      "values": [
+        "Nuvasive",
+        "https://www.nuvasive.com/",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "nonEmptyCount": 2
+    },
+    {
+      "rowNumber": 48,
+      "values": [
+        "Next Orthosurgical",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "nonEmptyCount": 1
+    },
+    {
+      "rowNumber": 49,
+      "values": [
+        "University College London",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "nonEmptyCount": 1
+    },
+    {
+      "rowNumber": 50,
+      "values": [
+        "Disanto Technologies",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "nonEmptyCount": 1
+    }
+  ]
+}
